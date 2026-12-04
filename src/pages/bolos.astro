@@ -8,6 +8,9 @@ import Footer from '../components/Footer.astro';
 
 // Lista de bolos com a categoria associada
 import { bolos } from '../data/bolos';
+import { doces } from '../data/doces';
+
+const catalogoCompleto = [...bolos, ...doces];
 ---
 
 <Layout title="Bolos Autorais | The Veganices">
@@ -52,13 +55,13 @@ import { bolos } from '../data/bolos';
 
           <!-- Grid de Bolos -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {bolos.map(bolo => (
-              <div class="bolo-item transition-all duration-300" data-categoria={bolo.categoriaSlug}>
+            {catalogoCompleto.map(item => (
+              <div class="bolo-item transition-all duration-300" data-categoria={item.categoriaSlug}>
                 <CardProduto 
-                  nome={bolo.nome}
-                  descricao={bolo.descricao}
-                  imagem={bolo.imagem}
-                  categoria={bolo.categoriaNome}
+                  nome={item.nome}
+                  descricao={item.descricao}
+                  imagem={item.imagem}
+                  categoria={item.categoriaNome}
                 />
               </div>
             ))}
