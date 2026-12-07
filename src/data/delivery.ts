@@ -5,8 +5,6 @@ export interface ItemDelivery {
   imagem: string;
   categoriaNome: string;
   categoriaSlug: string;
-  preco: string;
-  linkPedido: string;
 }
 
 export const produtosAutorais: ItemDelivery[] = [
@@ -16,9 +14,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Camadas generosas de bolo fofinho intercaladas com recheio artesanal cremoso.",
     imagem: "/doces/delivery/BolosNaCumbuca.JPG",
     categoriaNome: "Cumbucas & Sobremesas",
-    categoriaSlug: "cumbucas",
-    preco: "R$ 18,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "cumbucas"
   },
   {
     id: "brigadeiro-de-colher",
@@ -26,9 +22,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Brigadeiro 100% vegetal ultra cremoso, perfeito para comer de colher.",
     imagem: "/doces/delivery/BrigadeiroDeColher.JPG",
     categoriaNome: "Doces de Colher",
-    categoriaSlug: "colher",
-    preco: "R$ 14,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "colher"
   },
   {
     id: "churros-edicao-especial",
@@ -36,9 +30,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Churros estaladiços servidos acompanhados de doce de leite vegetal cremoso.",
     imagem: "/doces/delivery/Churros-EdiçãoEspecial.JPG",
     categoriaNome: "Especiais",
-    categoriaSlug: "especiais",
-    preco: "R$ 20,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "especiais"
   },
   {
     id: "cookie",
@@ -46,9 +38,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Cookie crocante por fora e macio por dentro, com generosas gotas de chocolate.",
     imagem: "/doces/delivery/Cookie.jpg",
     categoriaNome: "Cookies & Biscoitos",
-    categoriaSlug: "cookies",
-    preco: "R$ 10,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "cookies"
   },
   {
     id: "doce-de-leite-de-colher",
@@ -56,9 +46,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Doce de leite vegetal artesanal, aveludado e com sabor marcante.",
     imagem: "/doces/delivery/DoceDeLeiteDeColher.JPG",
     categoriaNome: "Doces de Colher",
-    categoriaSlug: "colher",
-    preco: "R$ 14,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "colher"
   },
   {
     id: "caixa-docinhos-encomenda",
@@ -66,9 +54,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Seleção de docinhos artesanais em forminhas, ideal para festas e eventos.",
     imagem: "/doces/delivery/IMG_9330.JPG",
     categoriaNome: "Kits & Encomendas",
-    categoriaSlug: "encomendas",
-    preco: "R$ 45,00",
-    linkPedido: "https://wa.me/552121478421?text=Olá!%20Gostaria%20de%20encomendar%20uma%20caixa%20de%20docinhos"
+    categoriaSlug: "encomendas"
   },
   {
     id: "mini-brownies-encomenda",
@@ -76,9 +62,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Quadradinhos de brownie de chocolate intenso em caixa especial para presente.",
     imagem: "/doces/delivery/MiniBrowniesEncomenda.JPG",
     categoriaNome: "Kits & Encomendas",
-    categoriaSlug: "encomendas",
-    preco: "R$ 38,00",
-    linkPedido: "https://wa.me/552121478421?text=Olá!%20Gostaria%20de%20encomendar%20mini%20brownies"
+    categoriaSlug: "encomendas"
   },
   {
     id: "mini-cookies-encomenda",
@@ -86,19 +70,15 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Porção de mini cookies artesanais crocantes, perfeitos para partilhar.",
     imagem: "/doces/delivery/MiniCookiesEncomenda.JPG",
     categoriaNome: "Kits & Encomendas",
-    categoriaSlug: "encomendas",
-    preco: "R$ 32,00",
-    linkPedido: "https://wa.me/552121478421?text=Olá!%20Gostaria%20de%20encomendar%20mini%20cookies"
+    categoriaSlug: "encomendas"
   },
   {
     id: "palha-italiana",
     nome: "Palha Italiana",
     descricao: "Combinação clássica de brigadeiro cremoso com pedaços crocantes de biscoito.",
-    imagem: "/doces/delivery/Palhaltaliana.jpg",
+    imagem: "/doces/delivery/PalhaItaliana.jpg",
     categoriaNome: "Doces Individuais",
-    categoriaSlug: "individuais",
-    preco: "R$ 12,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "individuais"
   },
   {
     id: "paves",
@@ -106,9 +86,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Sobremesa clássica montada em camadas com creme macio e biscoito artesanal.",
     imagem: "/doces/delivery/Pavês.JPG",
     categoriaNome: "Cumbucas & Sobremesas",
-    categoriaSlug: "cumbucas",
-    preco: "R$ 18,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "cumbucas"
   },
   {
     id: "torta-3-limoes-cumbuca",
@@ -116,9 +94,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Torta de limão refrescante com equilíbrio perfeito entre o azedinho e o doce.",
     imagem: "/doces/delivery/Torta3LimõesNaCumbuca.JPG",
     categoriaNome: "Cumbucas & Sobremesas",
-    categoriaSlug: "cumbucas",
-    preco: "R$ 18,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "cumbucas"
   },
   {
     id: "torta-alema-cumbuca",
@@ -126,9 +102,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Camadas intercaladas de creme suave, biscoito e cobertura rica de chocolate.",
     imagem: "/doces/delivery/TortaAlemãNaCumbuca.JPG",
     categoriaNome: "Cumbucas & Sobremesas",
-    categoriaSlug: "cumbucas",
-    preco: "R$ 18,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "cumbucas"
   },
   {
     id: "torta-cookie",
@@ -136,9 +110,7 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Fatia generosa de torta feita de cookie recheada com creme de chocolate.",
     imagem: "/doces/delivery/tortaCookie.JPG",
     categoriaNome: "Cumbucas & Sobremesas",
-    categoriaSlug: "cumbucas",
-    preco: "R$ 16,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "cumbucas"
   },
   {
     id: "torta-crocante-cumbuca",
@@ -146,8 +118,6 @@ export const produtosAutorais: ItemDelivery[] = [
     descricao: "Creme aveludado coberto com praliné crocante de amêndoas/castanhas.",
     imagem: "/doces/delivery/TortaCrocanteNaCumbuca.JPG",
     categoriaNome: "Cumbucas & Sobremesas",
-    categoriaSlug: "cumbucas",
-    preco: "R$ 18,00",
-    linkPedido: "https://goomer.app/theveganices"
+    categoriaSlug: "cumbucas"
   }
 ];
