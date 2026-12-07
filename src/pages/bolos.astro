@@ -11,7 +11,9 @@ import { bolos } from '../data/bolos';
 import { doces } from '../data/doces';
 
 const catalogoCompleto = [...bolos, ...doces];
+
 ---
+
 
 <Layout title="Bolos Autorais | The Veganices">
   <div class="relative min-h-screen bg-[url('/pattern/rosa-10.png')] bg-repeat bg-[size:2000px]">
@@ -33,7 +35,7 @@ const catalogoCompleto = [...bolos, ...doces];
           <div class="flex flex-wrap items-center justify-center gap-3 mb-10">
             <button 
               class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all shadow-sm bg-[#456D57] text-[#F6EEE3]"
-              data-categoria="todos"
+              data-categoria="bolos"
             >
               🍰 Bolos
             </button>
@@ -55,17 +57,26 @@ const catalogoCompleto = [...bolos, ...doces];
 
           <!-- Grid de Bolos -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {catalogoCompleto.map(item => (
-              <div class="bolo-item transition-all duration-300" data-categoria={item.categoriaSlug}>
+          {catalogoCompleto.map(item => {
+            const esconderInicialmente = item.categoriaSlug === 'outros' || item.categoriaSlug === 'sazonais';
+
+            return (
+              <div 
+                class:list={[
+                  "bolo-item transition-all duration-300",
+                  { "hidden": esconderInicialmente }
+                ]} 
+                data-categoria={item.categoriaSlug}
+              >
                 <CardProduto 
                   nome={item.nome}
-                  descricao={item.descricao}
                   imagem={item.imagem}
                   categoria={item.categoriaNome}
                 />
               </div>
-            ))}
-          </div>
+            );
+          })}
+</div>
 
         </main>
       </div>
@@ -94,14 +105,15 @@ const catalogoCompleto = [...bolos, ...doces];
 
       const categoriaSelecionada = btn.getAttribute('data-categoria');
 
-      // 3. Exibe/oculta os cards
+      // 3. Mostra ou esconde os cards usando a classe 'hidden'
       boloItems.forEach(item => {
         const itemCategoria = item.getAttribute('data-categoria');
+        const ehBolo = categoriaSelecionada === 'bolos' && itemCategoria !== 'outros' && itemCategoria !== 'sazonais';
 
-        if (categoriaSelecionada === 'todos' || itemCategoria === categoriaSelecionada) {
-          (item as HTMLElement).style.display = 'block';
+        if (ehBolo || itemCategoria === categoriaSelecionada) {
+          item.classList.remove('hidden');
         } else {
-          (item as HTMLElement).style.display = 'none';
+          item.classList.add('hidden');
         }
       });
     });

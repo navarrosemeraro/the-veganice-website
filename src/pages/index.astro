@@ -5,10 +5,7 @@ import SubHeader from '../components/SubHeader.astro';
 import Carrossel from '../components/Carousel.astro';
 import AsChefs from '../components/AsChefs.astro';
 import Delivery from '../components/Delivery.astro';
-import Contato from '../components/Contato.astro';
 import Footer from '../components/Footer.astro';
-import QuickNav from '../components/QuickNav.astro';
-
 ---
 
 <Layout title="The Veganices | Doces Veganos">
@@ -56,7 +53,7 @@ import QuickNav from '../components/QuickNav.astro';
           <Carrossel />
         </section>
 
-        <!-- Divisor decorativo da marca -->
+        <!-- Divisor decorativo -->
         <div class="flex items-center justify-center gap-2 mt-6">
           <span class="h-px w-12 bg-[#B7CEAE]"></span>
           <span class="w-2 h-2 rounded-full bg-[#456D57]"></span>
@@ -67,18 +64,19 @@ import QuickNav from '../components/QuickNav.astro';
           <AsChefs />
         </section>
 
-        <section id="doces">
+        <div class="flex items-center justify-center gap-2 mt-6">
+          <span class="h-px w-12 bg-[#B7CEAE]"></span>
+          <span class="w-2 h-2 rounded-full bg-[#456D57]"></span>
+          <span class="h-px w-12 bg-[#B7CEAE]"></span>
+        </div>
+
+        <section id="delivery">
           <Delivery />
         </section>
 
-        <section id="delivery">
-          <Contato />
-        </section>
       </main>
 
       <Footer />
     </div>
-
-    <QuickNav />
   </div>
 </Layout>
