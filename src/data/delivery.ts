@@ -29,8 +29,8 @@ export const produtosAutorais: ItemDelivery[] = [
     nome: "Churros (Edição Especial)",
     descricao: "Churros estaladiços servidos acompanhados de doce de leite vegetal cremoso.",
     imagem: "/doces/delivery/Churros-EdiçãoEspecial.JPG",
-    categoriaNome: "Especiais",
-    categoriaSlug: "especiais"
+    categoriaNome: "Sazonais",
+    categoriaSlug: "sazonais"
   },
   {
     id: "cookie",
@@ -49,44 +49,12 @@ export const produtosAutorais: ItemDelivery[] = [
     categoriaSlug: "colher"
   },
   {
-    id: "caixa-docinhos-encomenda",
-    nome: "Caixa de Docinhos Sortidos",
-    descricao: "Seleção de docinhos artesanais em forminhas, ideal para festas e eventos.",
-    imagem: "/doces/delivery/IMG_9330.JPG",
-    categoriaNome: "Kits & Encomendas",
-    categoriaSlug: "encomendas"
-  },
-  {
-    id: "mini-brownies-encomenda",
-    nome: "Caixa de Mini Brownies",
-    descricao: "Quadradinhos de brownie de chocolate intenso em caixa especial para presente.",
-    imagem: "/doces/delivery/MiniBrowniesEncomenda.JPG",
-    categoriaNome: "Kits & Encomendas",
-    categoriaSlug: "encomendas"
-  },
-  {
-    id: "mini-cookies-encomenda",
-    nome: "Caixa de Mini Cookies",
-    descricao: "Porção de mini cookies artesanais crocantes, perfeitos para partilhar.",
-    imagem: "/doces/delivery/MiniCookiesEncomenda.JPG",
-    categoriaNome: "Kits & Encomendas",
-    categoriaSlug: "encomendas"
-  },
-  {
     id: "palha-italiana",
     nome: "Palha Italiana",
     descricao: "Combinação clássica de brigadeiro cremoso com pedaços crocantes de biscoito.",
     imagem: "/doces/delivery/PalhaItaliana.jpg",
     categoriaNome: "Doces Individuais",
     categoriaSlug: "individuais"
-  },
-  {
-    id: "paves",
-    nome: "Pavê na Cumbuca",
-    descricao: "Sobremesa clássica montada em camadas com creme macio e biscoito artesanal.",
-    imagem: "/doces/delivery/Pavês.JPG",
-    categoriaNome: "Cumbucas & Sobremesas",
-    categoriaSlug: "cumbucas"
   },
   {
     id: "torta-3-limoes-cumbuca",

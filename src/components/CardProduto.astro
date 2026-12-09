@@ -2,17 +2,22 @@
 interface Props {
   nome: string;
   imagem: string;
+  descricao?: string;
   categoria?: string;
 }
 
-const {nome, imagem, categoria} = Astro.props;
+const { nome, imagem, descricao, categoria } = Astro.props;
 ---
 
-<div class="bg-[#F6EEE3] rounded-3xl p-5 border border-[#B7CEAE]/50 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
-  <div>
-    <div class="overflow-hidden rounded-2xl h-56 bg-[#F3E1CB] relative">
-      <img src={imagem} alt={nome} class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
-      {categoria}
-    </div>
+<div class="bg-[#F6EEE3] rounded-3xl overflow-hidden border border-[#B7CEAE] shadow-sm flex flex-col">
+  <!-- O container da imagem precisa ter 'relative' -->
+  <div class="relative aspect-[4/3] w-full overflow-hidden">
+    <img src={imagem} alt={nome} class="w-full h-full object-cover" />
+
+    {categoria && (
+      <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-[15px] font-bold bg-[#FFD0CC] text-[#456D57] shadow-sm">
+        {categoria}
+      </span>
+    )}
   </div>
 </div>

@@ -33,8 +33,11 @@ import { produtosAutorais } from '../data/delivery';
               <h2 class="text-xl md:text-2xl font-bold text-[#456D57]">
                 Disponível no iFood e Goomer
               </h2>
-              <p class="text-xs md:text-sm font-light text-[#456D57]/80">
+              <h4 class="font-bold text-[#456D57]/80">
                 Entregas rápidas de produtos congelados, sobremesas e itens de parceiros.
+              </h4>
+              <p  class="text-xs md:text-sm font-bold text-[#000000]/80">
+                Delivery: Qua a Dom: 18h às 22h
               </p>
             </div>
 
@@ -79,6 +82,7 @@ import { produtosAutorais } from '../data/delivery';
                 <CardProduto 
                   nome={item.nome}
                   imagem={item.imagem}
+                  categoria={item.categoriaSlug === 'sazonais' ? item.categoriaNome : undefined}
                 />
               ))}
             </div>
