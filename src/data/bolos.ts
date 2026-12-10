@@ -119,5 +119,61 @@ export const bolos: Produto[] = [
     imagem: "/doces/bolos_autorais/VintageCakeVermelhoEDourado.jpg",
     categoriaNome: "Bolos",
     categoriaSlug: "bolos",
+  },
+  {
+    id: "bolo-tematico-shadow",
+    nome: "Bolo Temático Shadow",
+    descricao: "Bolo artesanal 100% vegetal com cobertura azul aveludada e ilustração feita à mão no topo.",
+    imagem: "/doces/bolos_autorais/IMG_3850.jpg",
+    categoriaNome: "Bolos",
+    categoriaSlug: "bolos"
+  },
+  {
+    id: "bolo-floral-vermelho",
+    nome: "Bolo Floral Vermelho Personalizado",
+    descricao: "Bolo festivo com cobertura vermelha intensa, aplicação delicada de margaridas e mensagem personalizada.",
+    imagem: "/doces/bolos_autorais/IMG_3897.jpg",
+    categoriaNome: "Bolos",
+    categoriaSlug: "bolos"
+  },
+  {
+    id: "bolo-gatinho-patinhas",
+    nome: "Bolo Gatinho & Patinhas",
+    descricao: "Bolo de cobertura clara com ilustração de gatinho preto na borda, patinhas na lateral e frase personalizada.",
+    imagem: "/doces/bolos_autorais/IMG_3898.jpg",
+    categoriaNome: "Bolos",
+    categoriaSlug: "bolos"
+  },
+  {
+    id: "bolo-vintage-azul-creme",
+    nome: "Bolo Vintage Azul & Creme",
+    descricao: "Bolo decorado em estilo vintage com trabalho artesanal de bicos em tons de azul e creme.",
+    imagem: "/doces/bolos_autorais/IMG_3996.jpg",
+    categoriaNome: "Bolos",
+    categoriaSlug: "bolos"
+  },
+  {
+    id: "bolo-vintage-preto-vinho",
+    nome: "Bolo Vintage Preto & Vinho",
+    descricao: "Bolo em estilo vintage com cobertura preta, acabamento artesanal em bicos vinho e ano personalizado no topo.",
+    imagem: "/doces/bolos_autorais/IMG_4057.jpg",
+    categoriaNome: "Bolos",
+    categoriaSlug: "bolos"
+  },
+  {
+    id: "bolo-ilustrado-jardim",
+    nome: "Bolo Artístico Jardim & Anime",
+    descricao: "Bolo com pintura personalizada no topo e acabamento botânico em bicos verdes com detalhes de frutinhas.",
+    imagem: "/doces/bolos_autorais/IMG_4208.jpg",
+    categoriaNome: "Bolos",
+    categoriaSlug: "bolos"
+  },
+  {
+    id: "bolo-botanico-folhagens",
+    nome: "Bolo Botânico Folhagens",
+    descricao: "Bolo minimalista de cobertura creme com pintura artesanal de folhas verdes e escrita delicada no topo.",
+    imagem: "/doces/bolos_autorais/IMG_4245.jpg",
+    categoriaNome: "Bolos",
+    categoriaSlug: "bolos"
   }
 ];

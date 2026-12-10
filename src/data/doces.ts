@@ -9,115 +9,51 @@ export interface Produto {
 
 export const doces:Produto[] = [
   {
-    id: "churros",
-    nome: "Churros com Brigadeiro",
-    descricao: "Churros artesanais crocantes acompanhados de brigadeiro cremoso 100% vegetal para mergulhar.",
-    imagem: "/doces/doces/churros.JPG",
+    id: "docinhos-encomenda",
+    nome: "Caixa de Docinhos Sortidos",
+    descricao: "Seleção artesanal de brigadeiros e docinhos 100% vegetais em caixa para festas e eventos.",
+    imagem: "/doces/doces/Docinhos.jpg",
     categoriaNome: "Doces",
     categoriaSlug: "outros"
   },
   {
-    id: "cumbuca-crocante",
-    nome: "Torta Crocante na Cumbuca",
-    descricao: "Camadas de creme artesanal aveludado finalizadas com calda e castanhas crocantes na cumbuca.",
-    imagem: "/doces/doces/cumbuca.JPG",
+    id: "mini-brownies",
+    nome: "Caixa de Mini Brownies",
+    descricao: "Quadradinhos úmidos e intensos de brownie de chocolate 100% vegetal em caixa para compartilhar ou presentear.",
+    imagem: "/doces/doces/Mini Brownies.JPG",
     categoriaNome: "Doces",
     categoriaSlug: "outros"
   },
   {
-    id: "torta-cookie",
-    nome: "Torta Cookie",
-    descricao: "Torta de massa de cookie artesanal com gotas de chocolate e recheio cremoso.",
-    imagem: "/doces/doces/tortaCookie.JPG",
+    id: "mini-cookies",
+    nome: "Caixa de Mini Cookies",
+    descricao: "Porção generosa de mini cookies artesanais crocantes com gotas de chocolate em caixa especial.",
+    imagem: "/doces/doces/Mini Cookies.JPG",
     categoriaNome: "Doces",
     categoriaSlug: "outros"
   },
   {
-    id: "barra-caramelo-chocolate",
-    nome: "Barra de Caramelo com Chocolate",
-    descricao: "Base amanteigada vegetal com camada generosa de caramelo cremoso e cobertura de chocolate.",
-    imagem: "/doces/doces/naosei.JPG",
+    id: "pave-torta-alema",
+    nome: "Pavê Torta Alemã",
+    descricao: "Camadas cremosas de creme artesanal e biscoito finalizadas com cobertura rica de ganache de chocolate.",
+    imagem: "/doces/doces/Pavê Torta Alemã.JPG",
     categoriaNome: "Doces",
     categoriaSlug: "outros"
   },
   {
-    id: "creme-morango",
-    nome: "Creme de Morango na Cumbuca",
-    descricao: "Sobremesa leve de creme vegetal aerado finalizada com morango fresco na cumbuca.",
-    imagem: "/doces/doces/creme_morango.JPG",
+    id: "pave-torta-crocante",
+    nome: "Pavê Torta Crocante",
+    descricao: "Sobremesa em camadas de creme aveludado, calda de caramelo e praliné crocante de castanhas.",
+    imagem: "/doces/doces/Pavê Torta Crocante.JPG",
     categoriaNome: "Doces",
     categoriaSlug: "outros"
   },
   {
-    id: "palha-italiana",
-    nome: "Palha Italiana",
-    descricao: "Quadradinhos de brigadeiro intenso 100% vegetal com pedaços crocantes de biscoito.",
-    imagem: "/doces/doces/palha_italiana.JPG",
+    id: "torta-cookie-12cm",
+    nome: "Torta Cookie (12cm)",
+    descricao: "Torta inteira de massa de cookie artesanal com gotas de chocolate e recheio cremoso intenso de chocolate.",
+    imagem: "/doces/doces/Torta Cookie 12cm.JPG",
     categoriaNome: "Doces",
     categoriaSlug: "outros"
-  },
-  {
-    id: "pao-de-mel",
-    nome: "Pão de Mel Vegano",
-    descricao: "Massa fofinha e aromática com especiarias, recheada e banhada em chocolate meio amargo.",
-    imagem: "/doces/doces/paoDeMel.JPG",
-    categoriaNome: "Doces",
-    categoriaSlug: "outros"
-  },
-  {
-    id: "pudim",
-    nome: "Pudim Vegano",
-    descricao: "Pudim cremoso sem ingredientes de origem animal servido com calda artesanal de caramelo.",
-    imagem: "/doces/doces/pudim.JPG",
-    categoriaNome: "Doces",
-    categoriaSlug: "outros"
-  },
-  {
-    id: "biscoito-cookie",
-    nome: "Cookies Artesanais",
-    descricao: "Cookies crocantes por fora e macios por dentro com gotas generosas de chocolate.",
-    imagem: "/doces/doces/biscoito.JPG",
-    categoriaNome: "Doces",
-    categoriaSlug: "outros"
-  },
-  {
-    id: "cumbuca-limao",
-    nome: "Torta de Limão na Cumbuca",
-    descricao: "Creme cítrico e refrescante de limão sobre base crocante servido na cumbuca.",
-    imagem: "/doces/doces/cumbuca2.JPG",
-    categoriaNome: "Doces",
-    categoriaSlug: "outros"
-  },
-  {
-    id: "cumbuca-alema",
-    nome: "Torta Alemã na Cumbuca",
-    descricao: "Camadas de creme suave e biscoito finalizadas com ganache de chocolate na cumbuca.",
-    imagem: "/doces/doces/cumbuca3.JPG",
-    categoriaNome: "Doces",
-    categoriaSlug: "outros"
-  },
-  {
-    id: "brownie-nozes",
-    nome: "Brownie de Chocolate com Nozes",
-    descricao: "Brownie úmido e intenso de chocolate 100% vegetal com pedaços crocantes de nozes.",
-    imagem: "/doces/doces/naosei2.JPG",
-    categoriaNome: "Doces",
-    categoriaSlug: "outros"
-  },
-  {
-    id: "chocotone-natal",
-    nome: "Chocotone de Doce de Leite",
-    descricao: "Gostoso demaise",
-    imagem: "/doces/doces/ChocotonesNatal.JPG",
-    categoriaNome: "Natal",
-    categoriaSlug: "sazonais"
-  },
-  {
-    id: "ovo-pascoa",
-    nome: "Ovo De Páscoa",
-    descricao: "Gostoso demaise",
-    imagem: "/doces/doces/OvosDePáscoa.JPG",
-    categoriaNome: "Páscoa",
-    categoriaSlug: "sazonais"
   }
 ];

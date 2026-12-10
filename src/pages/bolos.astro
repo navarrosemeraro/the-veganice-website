@@ -9,17 +9,19 @@ import Footer from '../components/Footer.astro';
 // Lista de bolos com a categoria associada
 import { bolos } from '../data/bolos';
 import { doces } from '../data/doces';
+import { sazonais } from '../data/sazonais';
 
-const catalogoCompleto = [...bolos, ...doces];
+const catalogoCompleto = [...bolos, ...doces, ...sazonais];
 
 ---
 
 
 <Layout title="Bolos Autorais | The Veganices">
-  <div class="relative min-h-screen bg-[url('/pattern/rosa-10.png')] bg-repeat bg-[size:2000px]">
+  <!-- O BACKGROUND ESTÁ AQUI -->
+  <div class="relative min-h-screen bg-[url('/pattern/areia-grande.png')] bg-repeat bg-[size:2000px]">
     
     <!-- Overlay/Sobreposição suave para o fundo -->
-    <div class="absolute inset-0 bg-[#F6EEE3]/85 backdrop-blur-[1px]"></div>
+    <div class="absolute inset-0 bg-[#F7E3DA]/60"></div>
 
     <!-- Conteúdo Principal e Rodapé empilhados -->
     <div class="relative z-10 flex flex-col min-h-screen justify-between">

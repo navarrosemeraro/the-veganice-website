@@ -29,7 +29,7 @@ export const produtosAutorais: ItemDelivery[] = [
     nome: "Churros (Edição Especial)",
     descricao: "Churros estaladiços servidos acompanhados de doce de leite vegetal cremoso.",
     imagem: "/doces/delivery/Churros-EdiçãoEspecial.JPG",
-    categoriaNome: "Sazonais",
+    categoriaNome: "Sazonal",
     categoriaSlug: "sazonais"
   },
   {
@@ -87,5 +87,37 @@ export const produtosAutorais: ItemDelivery[] = [
     imagem: "/doces/delivery/TortaCrocanteNaCumbuca.JPG",
     categoriaNome: "Cumbucas & Sobremesas",
     categoriaSlug: "cumbucas"
+  },
+  {
+    id: "gelato-artesanal",
+    nome: "Gelato Artesanal",
+    descricao: "Gelato cremoso 100% vegetal servido com calda artesanal de chocolate.",
+    imagem: "/doces/delivery/gelato.jpg",
+    categoriaNome: "Sazonal",
+    categoriaSlug: "sazonais"
+  },
+  {
+    id: "brownie-castanhas-delivery",
+    nome: "Brownie de Chocolate com Castanhas",
+    descricao: "Brownie úmido e intenso de chocolate 100% vegetal com pedaços crocantes de castanhas.",
+    imagem: "/doces/delivery/IMG_3082.jpg",
+    categoriaNome: "Delivery",
+    categoriaSlug: "delivery"
+  },
+  {
+    id: "biscoitos-casadinhos-parceiro",
+    nome: "Biscoitos Casadinhos Artesanais",
+    descricao: "Pote de biscoitos amanteigados 100% vegetais recheados, produzidos por parceiros artesanais.",
+    imagem: "/doces/delivery/biscoitos_parceiro.JPG",
+    categoriaNome: "Parceiros",
+    categoriaSlug: "parceiros"
+  },
+  {
+    id: "salgados-assados-parceiro",
+    nome: "Salgados Assados Veganos",
+    descricao: "Salgados artesanais assados de massa macia com recheio cremoso 100% vegetal, produzidos por parceiros.",
+    imagem: "/doces/delivery/salgados_parceiro.JPG",
+    categoriaNome: "Parceiros",
+    categoriaSlug: "parceiros"
   }
 ];
