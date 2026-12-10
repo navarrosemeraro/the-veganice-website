@@ -84,6 +84,7 @@ import { produtosAutorais } from '../data/delivery';
                   nome={item.nome}
                   imagem={item.imagem}
                   categoria={item.categoriaSlug === 'sazonais' || item.categoriaSlug === 'parceiros' ? item.categoriaNome : undefined}
+                  delivery={true}
                 />
               ))}
             </div>

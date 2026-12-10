@@ -98,7 +98,7 @@ export const produtosAutorais: ItemDelivery[] = [
   },
   {
     id: "brownie-castanhas-delivery",
-    nome: "Brownie de Chocolate com Castanhas",
+    nome: "Brownie de Chocolate",
     descricao: "Brownie úmido e intenso de chocolate 100% vegetal com pedaços crocantes de castanhas.",
     imagem: "/doces/delivery/IMG_3082.jpg",
     categoriaNome: "Delivery",

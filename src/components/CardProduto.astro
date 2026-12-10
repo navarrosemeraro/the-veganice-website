@@ -4,9 +4,10 @@ interface Props {
   imagem: string;
   descricao?: string;
   categoria?: string;
+  delivery?: boolean;
 }
 
-const { nome, imagem, descricao, categoria } = Astro.props;
+const { nome, imagem, descricao, categoria, delivery } = Astro.props;
 ---
 
 <div class="bg-[#F6EEE3] rounded-3xl overflow-hidden border border-[#B7CEAE] shadow-sm flex flex-col">
@@ -20,4 +21,13 @@ const { nome, imagem, descricao, categoria } = Astro.props;
       </span>
     )}
   </div>
+
+  <!-- Nome do doce abaixo da foto (apenas na página delivery) -->
+  {delivery && (
+    <div class="px-4 py-3.5 text-center border-t border-[#B7CEAE]/40">
+      <h3 class="text-base sm:text-lg font-bold text-[#456D57] leading-snug">
+        {nome}
+      </h3>
+    </div>
+  )}
 </div>
