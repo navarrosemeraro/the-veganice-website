@@ -1,37 +1,36 @@
 <div id="custom-carousel" class="relative w-full max-w-3xl mx-auto py-4">
-  <!-- Wrapper com altura reduzida e bordas arredondadas -->
-  <div class="relative h-[280px] sm:h-[350px] md:h-[420px] overflow-hidden rounded-2xl shadow-md">
+  <!-- 'isolate' garante que o Safari respeite o rounded-2xl durante o translateX -->
+  <div class="relative isolate h-[280px] sm:h-[350px] md:h-[420px] overflow-hidden rounded-2xl shadow-md">
     
     <!-- Trilho deslizante -->
-    <div id="carousel-track" class="flex h-full w-full transition-transform duration-700 ease-in-out">
+    <div id="carousel-track" class="flex h-full w-full transition-transform duration-700 ease-in-out touch-pan-y">
       
       <!-- Slide 1 -->
-      <div class="min-w-full h-full shrink-0">
-        <img src="/doces/bolos/IMG_0134.JPG" class="w-full h-full object-cover object-[center_30%] transition-transform duration-500 hover:scale-105" alt="Bolo 1" />
+      <div class="flex-[0_0_100%] w-full max-w-full h-full overflow-hidden">
+        <img src="/doces/bolos/IMG_0134.JPG" class="block w-full h-full object-cover object-[center_30%] transition-transform duration-500 md:hover:scale-105" alt="Bolo 1" />
       </div>
 
       <!-- Slide 2 -->
-      <div class="min-w-full h-full shrink-0">
-        <img src="/doces/bolos/IMG_0210.JPG" class="w-full h-full object-cover object-[center_30%] transition-transform duration-500 hover:scale-105" alt="Bolo 2" />
+      <div class="flex-[0_0_100%] w-full max-w-full h-full overflow-hidden">
+        <img src="/doces/bolos/IMG_0210.JPG" class="block w-full h-full object-cover object-[center_30%] transition-transform duration-500 md:hover:scale-105" alt="Bolo 2" />
       </div>
 
       <!-- Slide 3 -->
-      <div class="min-w-full h-full shrink-0">
-        <img src="/doces/bolos/41Anos_2.JPG" class="w-full h-full object-cover object-[center_30%] transition-transform duration-500 hover:scale-105" alt="Bolo 3" />
+      <div class="flex-[0_0_100%] w-full max-w-full h-full overflow-hidden">
+        <img src="/doces/bolos/41Anos_2.JPG" class="block w-full h-full object-cover object-[center_30%] transition-transform duration-500 md:hover:scale-105" alt="Bolo 3" />
       </div>
 
       <!-- Slide 4 -->
-      <div class="min-w-full h-full shrink-0">
-        <img src="/doces/bolos/IMG_0266.JPG" class="w-full h-full object-cover object-[center_30%] transition-transform duration-500 hover:scale-105" alt="Bolo 4" />
+      <div class="flex-[0_0_100%] w-full max-w-full h-full overflow-hidden">
+        <img src="/doces/bolos/IMG_0266.JPG" class="block w-full h-full object-cover object-[center_30%] transition-transform duration-500 md:hover:scale-105" alt="Bolo 4" />
       </div>
 
       <!-- Slide 5 -->
-      <div class="min-w-full h-full shrink-0">
-        <img src="/doces/bolos/flowers_1.JPG" class="w-full h-full object-cover object-[center_25%] transition-transform duration-500 hover:scale-105" alt="Bolo 5" />
+      <div class="flex-[0_0_100%] w-full max-w-full h-full overflow-hidden">
+        <img src="/doces/bolos/flowers_1.JPG" class="block w-full h-full object-cover object-[center_25%] transition-transform duration-500 md:hover:scale-105" alt="Bolo 5" />
       </div>
 
     </div>
-
   </div>
 
   <!-- Botão Anterior -->
@@ -52,6 +51,7 @@
   const totalSlides = track?.children.length || 0;
   let currentIndex = 0;
   let timer: ReturnType<typeof setInterval>;
+  let touchStartX = 0;
 
   function updateCarousel(index: number) {
     if (track) {
@@ -87,6 +87,20 @@
     prevSlide();
     startAutoplay();
   });
+
+  // Suporte a deslizar com o dedo no celular
+  track?.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+    stopAutoplay();
+  }, { passive: true });
+
+  track?.addEventListener('touchend', (e) => {
+    const diff = touchStartX - e.changedTouches[0].screenX;
+    if (Math.abs(diff) > 40) {
+      diff > 0 ? nextSlide() : prevSlide();
+    }
+    startAutoplay();
+  }, { passive: true });
 
   startAutoplay();
 </script>
