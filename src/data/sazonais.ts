@@ -12,7 +12,7 @@ export const sazonais:Produto[] = [
         id: "chocotone-natal",
         nome: "Chocotone de Doce de Leite",
         descricao: "Gostoso demaise",
-        imagem: "/doces/sazonais/ChocotonesNatal.JPG",
+        imagem: "/doces/sazonais/ChocotonesNatal.webp",
         categoriaNome: "Cardápio de Natal",
         categoriaSlug: "sazonais"
     },
@@ -20,7 +20,7 @@ export const sazonais:Produto[] = [
         id: "ovo-pascoa",
         nome: "Ovo De Páscoa",
         descricao: "Gostoso demaise",
-        imagem: "/doces/sazonais/OvosDePascoa.jpg",
+        imagem: "/doces/sazonais/OvosDePascoa.webp",
         categoriaNome: "Cardápio de Páscoa",
         categoriaSlug: "sazonais"
     },
@@ -28,7 +28,7 @@ export const sazonais:Produto[] = [
         id: "arte-bento",
         nome: "Arte no Bentô",
         descricao: "Decore o seu bolo da forma que você quiser!",
-        imagem: "/doces/sazonais/arte-bento-copia.jpg",
+        imagem: "/doces/sazonais/arte-bento-copia.webp",
         categoriaNome: "Arte no Bentô",
         categoriaSlug: "sazonais"
     }
